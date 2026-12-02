@@ -1,6 +1,8 @@
 # panglm
 Fit a generalized linear model for panel data Use panglm With (In) R Software
 
+https://www.youtube.com/watch?v=H5ig5mS4oJ8
+
 Olah Data Semarang
 
 WA: +6285227746673 (085227746673)
